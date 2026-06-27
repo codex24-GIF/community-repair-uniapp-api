@@ -1,0 +1,39 @@
+{
+  "pages": [
+    {
+      "path": "pages/login/login",
+      "style": {
+        "navigationBarTitleText": "用户登录",
+        "navigationBarBackgroundColor": "#1677ff",
+        "navigationBarTextStyle": "white"
+      }
+    },
+    {
+      "path": "pages/user/index",
+      "style": {
+        "navigationBarTitleText": "社区便民报修",
+        "navigationBarBackgroundColor": "#1677ff",
+        "navigationBarTextStyle": "white"
+      }
+    },
+    {
+      "path": "pages/admin/index",
+      "style": {
+        "navigationBarTitleText": "物业管理中心",
+        "navigationBarBackgroundColor": "#722ed1",
+        "navigationBarTextStyle": "white"
+      }
+    },
+    {
+      "path": "pages/admin/detail",
+      "style": {
+        "navigationBarTitleText": "报修单详情",
+        "navigationBarBackgroundColor": "#722ed1",
+        "navigationBarTextStyle": "white"
+      }
+    }
+  ],
+  "globalStyle": {
+    "backgroundColor": "#f0f2f5"
+  }
+}
